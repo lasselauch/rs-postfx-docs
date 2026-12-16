@@ -47,7 +47,7 @@ fresh renders it had never seen:
 | Bloom | Matches on every single-pixel, patch and coloured-field configuration tested, and on real content: a 1080p production frame (eleven area lights, a mirror ball, a colour checker) matches Redshift's own bake to 0.002 rms in the added bloom, with the halo peak within 0.1 % and the far field within 1 % |
 | Streak | Matches on horizontal and vertical arms (angles that are multiples of 90°); at other angles, including the 20° default, a fine texture near each arm's core differs while arm directions, profile and total energy match — see the note on the [Parameters]({{site.baseurl}}/parameters#streak) page |
 | LUT | Matches Redshift's own sampling, including the half-texel lattice convention most implementations get wrong, on neutral and near-neutral content |
-| GPU rendering | A frame rendered on the graphics card matches the same frame rendered on the CPU to within about 5×10⁻⁶ of its peak value, checked in After Effects on both platforms and in DaVinci Resolve; Premiere Pro renders on the graphics card by default too, but that has not yet been checked pixel-for-pixel in a running Premiere Pro — see [GPU acceleration]({{site.baseurl}}/install#gpu-acceleration) |
+| GPU rendering | A frame rendered on the graphics card matches the same frame rendered on the CPU to within about 5×10⁻⁶ of its peak value, checked in After Effects and Premiere Pro on both platforms and in DaVinci Resolve — see [GPU acceleration]({{site.baseurl}}/install#gpu-acceleration) |
 
 These are our own verification results, not an independent audit — read them as "this is how it was tested",
 not as a certification.
